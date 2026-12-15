@@ -6,7 +6,7 @@
   versionCheckHook,
 }:
 let
-  version = "1.5.30";
+  version = "1.5.31";
 
   platformMap = {
     x86_64-linux = "linux_x64";
@@ -16,10 +16,10 @@ let
   };
 
   hashes = {
-    x86_64-linux = "sha256-cW9K88cUkstrQqcbzjnM5/hhwwH2kZulNIwpWtsDYGA=";
-    aarch64-linux = "sha256-fgPNW6eW5O4slh4whaH+ZWHnu1VOXyf0x1NRccM+0ZI=";
-    x86_64-darwin = "sha256-NVG/M0o/QIpb8aIItjlo4vpeYYQ9TlXT6BgMGcwC3LU=";
-    aarch64-darwin = "sha256-whEEPb/ceIPdk75mjN2wZ3+5Xd/q61oUpzIBbIdVu14=";
+    x86_64-linux = "sha256-Wqi371/pxdAIv87rnbatlRn1pL5LMtFXEeWZHpE40HY=";
+    aarch64-linux = "sha256-ghqo7TP8SUtT8Xixp3tvuem7tP0/nkHqMvtt7Rm+TQg=";
+    x86_64-darwin = "sha256-qU0sTwxZOMn/fccp/w3BnLb7Ka9JwFNPXJnzQKdfabY=";
+    aarch64-darwin = "sha256-NHUtt4zuDoRvIlOF7Z2NXbAhoGwQZ1hji3eP3M3WXVE=";
   };
 
   system = stdenvNoCC.hostPlatform.system;
